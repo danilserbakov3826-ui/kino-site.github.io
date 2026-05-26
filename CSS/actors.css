@@ -1,0 +1,122 @@
+.actors{
+    padding: 100px 0;
+}
+.actor-card{
+    border-radius: 10px;
+    border: 1px solid var(--main-color);
+    padding: 10px 10px 20px;
+    width: 270px;
+    cursor: pointer;
+    transition: var(--transition);
+    color: var(--main-color);
+}
+.actor-card:hover{
+    box-shadow: 0px 5px 9px 4px var(--main-color-opacity);
+}
+
+.actor-card img{
+    border-radius: 10px;
+    background-color: grey;
+    width: 247px;
+    display: block;
+    margin: 0 auto 22px;
+}
+.actor-card h3{
+font-weight: 400;
+font-size: 20px;
+text-align: center;
+}
+.wrapper__cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 270px);
+    gap: 30px;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+.recent{
+    margin-bottom: 100px;
+}
+.modal{
+    border-radius: 20px;
+    border: 1px solid var(--main-color);
+    padding: 30px;
+    color: var(--main-color);
+    width: 1000px;
+    position: fixed;
+    top: 120px;
+    left: 25%;
+    background-color: var(--secondaty-color);
+    display: none;
+}
+.modal__wrapper{
+    display: flex;
+    align-items: start;
+    gap: 50px;
+    margin-bottom: 30px;
+}
+.modal__img{
+    border-radius: 10px;
+    background-color: grey;
+    width: 300px;
+    display: block;
+}
+.modal__fio{
+    font-size: 50px;
+    font-weight: 400;
+    margin-bottom: 30px;
+    
+}
+
+.modal__age{
+    font-weight: 400;
+    font-size: 20px;
+    margin-bottom: 70px;
+}
+.modal-title{
+    font-weight: 400;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.modal__films-list{
+    list-style-image: url("../IMG/marker.png");
+    list-style-position: inside;
+}
+.modal__films-item{
+    font-weight: 400;
+    font-size: 16px;
+}
+.modal__bio-text{
+    font-weight: 400;
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+.modal__btn{
+    border-radius: 20px;
+    border: 1px solid var(--accent-color);
+    width: 250px;
+    padding: 15px 20px;
+    text-align: center;
+    cursor: pointer;
+    background-color: transparent;
+    display: block;
+    margin: 0 auto;
+    font-weight: 400;
+    font-size: 16px;
+    transition: var(--transition);
+    color: var(--main-color);
+}
+.modal__btn:hover{
+    color: var(--accent-color);
+}
+.modal__close{
+    background-image: url(../ICONS/close.png);
+    border: none;
+    height: 40px;
+    width: 40px;
+    background-color: transparent;
+    cursor: pointer;
+    position: absolute;
+    right: 30px;
+    top: 30px;
+}
